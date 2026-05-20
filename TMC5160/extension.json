@@ -1,0 +1,13 @@
+{
+  "name": "TMC5160",
+  "apiVersion": "1.0.0",
+  "author": "Yusaka",
+  "version": "0.0.2",
+  "description": "tmc5160",
+  "extensions": {
+    "TMC5160": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "HighLevelAnalyzer.Hla"
+    }
+  }
+}
